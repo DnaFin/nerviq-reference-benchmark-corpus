@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "node-api-service",
+    "label": "Node.js backend",
+    "before": 13,
+    "after": 49,
+    "delta": 36,
+    "benchmarkProjectedDelta": 33
+  },
+  {
+    "slug": "python-ml-service",
+    "label": "Python / ML service",
+    "before": 13,
+    "after": 49,
+    "delta": 36,
+    "benchmarkProjectedDelta": 34
+  },
+  {
+    "slug": "go-payments-service",
+    "label": "Go payments service",
+    "before": 12,
+    "after": 44,
+    "delta": 32,
+    "benchmarkProjectedDelta": 30
+  },
+  {
+    "slug": "flutter-mobile-app",
+    "label": "Flutter mobile app",
+    "before": 12,
+    "after": 45,
+    "delta": 33,
+    "benchmarkProjectedDelta": 31
+  },
+  {
+    "slug": "platform-monorepo",
+    "label": "Multi-package platform repo",
+    "before": 13,
+    "after": 49,
+    "delta": 36,
+    "benchmarkProjectedDelta": 33
+  }
+]

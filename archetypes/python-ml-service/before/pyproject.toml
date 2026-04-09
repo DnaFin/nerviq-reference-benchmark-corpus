@@ -1,0 +1,7 @@
+[project]
+name = "python-ml-service"
+version = "0.1.0"
+description = "Synthetic ML service archetype"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
